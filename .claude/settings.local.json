@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(source ~/.zshrc 2>/dev/null; which node && which npm && node -v && npm -v)",
+      "Bash(node -v && npm -v && which npx)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(mv /Users/alessandrofard/neohub/.claude /tmp/.claude_backup && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(npx shadcn@latest init -d 2>&1)"
+    ]
+  }
+}
