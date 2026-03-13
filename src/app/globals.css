@@ -45,75 +45,74 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* NeoHub custom colors */
+  --color-cream: #FDF8F3;
+  --color-warm-white: #FFFDFB;
+  --color-card-bg: #FFFFFF;
+  --color-pill-bg: #F5EDE5;
+  --color-pill-active: #3D3530;
+  --color-border-subtle: #EDE6DD;
+  --color-text-primary: #2C2520;
+  --color-text-secondary: #8A7E74;
+  --color-text-tertiary: #B5A99B;
+  --color-text-on-dark: #FFFDFB;
+  --color-accent-warm: #C4956A;
+  --color-accent-blush: #D4A5A0;
+  --color-accent-sage: #9BB09A;
+  --color-star-gold: #D4A64E;
+  --color-shadow: #2C252008;
+  --color-tag-kitchen: #E8D5C0;
+  --color-tag-companion: #D5DFCE;
+  --color-tag-garden: #C8D9C4;
+  --color-tag-wellness: #D4DFE8;
+  --color-tag-play: #DDD0E0;
+  --color-tag-work: #DDD8CE;
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --background: #FDF8F3;
+  --foreground: #2C2520;
+  --card: #FFFFFF;
+  --card-foreground: #2C2520;
+  --popover: #FFFFFF;
+  --popover-foreground: #2C2520;
+  --primary: #3D3530;
+  --primary-foreground: #FFFDFB;
+  --secondary: #F5EDE5;
+  --secondary-foreground: #2C2520;
+  --muted: #F5EDE5;
+  --muted-foreground: #8A7E74;
+  --accent: #F5EDE5;
+  --accent-foreground: #2C2520;
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --border: #EDE6DD;
+  --input: #EDE6DD;
+  --ring: #C4956A;
   --chart-1: oklch(0.809 0.105 251.813);
   --chart-2: oklch(0.623 0.214 259.815);
   --chart-3: oklch(0.546 0.245 262.881);
   --chart-4: oklch(0.488 0.243 264.376);
   --chart-5: oklch(0.424 0.199 265.638);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  --radius: 0.75rem;
+  --sidebar: #FFFDFB;
+  --sidebar-foreground: #2C2520;
+  --sidebar-primary: #3D3530;
+  --sidebar-primary-foreground: #FFFDFB;
+  --sidebar-accent: #F5EDE5;
+  --sidebar-accent-foreground: #2C2520;
+  --sidebar-border: #EDE6DD;
+  --sidebar-ring: #C4956A;
 }
 
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.809 0.105 251.813);
-  --chart-2: oklch(0.623 0.214 259.815);
-  --chart-3: oklch(0.546 0.245 262.881);
-  --chart-4: oklch(0.488 0.243 264.376);
-  --chart-5: oklch(0.424 0.199 265.638);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 @layer base {

@@ -5,7 +5,17 @@
       "Bash(node -v && npm -v && which npx)",
       "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm)",
       "Bash(mv /Users/alessandrofard/neohub/.claude /tmp/.claude_backup && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm)",
-      "Bash(npx shadcn@latest init -d 2>&1)"
+      "Bash(npx shadcn@latest init -d 2>&1)",
+      "Bash(npx shadcn@latest add badge card -y 2>&1)",
+      "Bash(npm install:*)",
+      "Bash(npx next:*)",
+      "Bash(kill %1 2>/dev/null; echo \"done\")",
+      "Bash(cd /Users/alessandrofard/neohub/public/images && mv rR7LI.jpeg morning-routine.jpg && mv 4qFGN.jpeg chefs-helper.jpg && mv lAveo.jpeg yoga-coach.jpg && mv hKcSj.jpeg plant-whisperer.jpg && mv I1HPV.jpeg story-time.jpg && rm -f *.svg morning-routine.jpg.bak 2>/dev/null && ls -la *.jpg)",
+      "Bash(cd /Users/alessandrofard/neohub/public/images && \\\\\nmv Rr2WR.jpeg skill-chefs-table-hero.jpg && \\\\\nmv EWHCy.jpeg skill-quest-companion-hero.jpg && \\\\\nmv ZZ76V.jpeg neo-avatar.jpg && \\\\\nmv O4mTr.jpeg perm-chefs-table-icon.jpg && \\\\\nmv wdgg4.jpeg live-hero.jpg && \\\\\nmv Afc3I.jpeg cat-kitchen.jpg && \\\\\nmv T1UzV.jpeg cat-companion.jpg && \\\\\nmv uX9JW.jpeg cat-garden.jpg && \\\\\nmv Jn1DQ.jpeg cat-wellness.jpg && \\\\\nmv Sd7jZ.jpeg cat-work.jpg && \\\\\nmv ge3bM.jpeg cat-play.jpg && \\\\\nmv XzdXr.jpeg cat-petcare.jpg && \\\\\nmv cOc4Z.jpeg cat-eldercare.jpg && \\\\\nmv H6EjC.jpeg cat-education.jpg && \\\\\nmv djk9r.jpeg cat-security.jpg && \\\\\nmv 8BipD.jpeg icon-chefs-table.jpg && \\\\\nmv vBIeO.jpeg icon-quest-companion.jpg && \\\\\nmv 4PbaY.jpeg icon-morning-routine.jpg && \\\\\nmv FXLI7.jpeg icon-garden-guide.jpg && \\\\\nls *.jpg | wc -l)",
+      "Bash(cd /Users/alessandrofard/neohub && npx tsc --noEmit --pretty 2>&1 | head -40)",
+      "Bash(npx tsc:*)",
+      "Bash(cd /Users/alessandrofard/neohub/public/images && \\\\\nmv Yhuww.jpeg cat-kitchen.jpg && \\\\\nmv zQEuM.jpeg cat-companion.jpg && \\\\\nmv 65jq4.jpeg cat-garden.jpg && \\\\\nmv IIFvl.jpeg cat-wellness.jpg && \\\\\nmv 65hhW.jpeg cat-work.jpg && \\\\\nmv 9q180.jpeg cat-play.jpg && \\\\\nmv 7Vkcp.jpeg cat-petcare.jpg && \\\\\nmv 2eB1c.jpeg cat-eldercare.jpg && \\\\\nmv yTft8.jpeg cat-education.jpg && \\\\\nmv 6IO9X.jpeg cat-security.jpg && \\\\\necho \"done\")",
+      "Bash(git init:*)"
     ]
   }
 }
